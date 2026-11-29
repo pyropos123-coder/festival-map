@@ -1,18 +1,6 @@
 {
- "updated": "2026-11-28T23:15:10.993Z",
+ "updated": "2026-11-29T23:37:52.928Z",
  "items": [
-  {
-   "id": "4179229",
-   "name": "거제 K-푸드로드 92데이",
-   "type": "food",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "place": "경상남도 거제시 옥포로6길 16 (옥포동) 옥포 삼겹살 거리",
-   "lat": 34.8907759762,
-   "lng": 128.6953285292,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
-   "tel": "0507-1312-9577"
-  },
   {
    "id": "2786391",
    "name": "광안리 M(Marvelous) 드론 × 레이저쇼",
@@ -72,18 +60,6 @@
    "lng": 127.2473630035,
    "img": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
    "tel": "041-730-2982, 2952, 2928"
-  },
-  {
-   "id": "3569496",
-   "name": "담그랑께 나누랑께",
-   "type": "culture",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "place": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "lat": 35.8157360959,
-   "lng": 127.1455680409,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/65/4163165_image2_1.jpg",
-   "tel": "063-232-9938"
   },
   {
    "id": "2598331",
@@ -194,18 +170,6 @@
    "tel": "053-668-1504"
   },
   {
-   "id": "293030",
-   "name": "안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’",
-   "type": "culture",
-   "start": "2026-04-04",
-   "end": "2026-11-29",
-   "place": "경기도 안성시 보개면 남사당로 198-2",
-   "lat": 37.0317706868448,
-   "lng": 127.310126633916,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/32/4039532_image2_1.jpg",
-   "tel": "031-678-2518"
-  },
-  {
    "id": "1762432",
    "name": "양평빙송어축제",
    "type": "culture",
@@ -290,18 +254,6 @@
    "tel": "052-271-8701"
   },
   {
-   "id": "3396705",
-   "name": "울산문화박람회",
-   "type": "culture",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "place": "울산광역시 울주군 삼남읍 울산역로 255",
-   "lat": 35.5556181512,
-   "lng": 129.1316552505,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/24/4144124_image2_1.jpg",
-   "tel": "052-255-1946"
-  },
-  {
    "id": "4098134",
    "name": "유성온날",
    "type": "culture",
@@ -312,18 +264,6 @@
    "lng": 127.3478052748,
    "img": "https://tong.visitkorea.or.kr/cms/resource/30/4098430_image2_1.jpg",
    "tel": "042-383-6855042-672-6857"
-  },
-  {
-   "id": "3468240",
-   "name": "전라관찰사의 탄생",
-   "type": "culture",
-   "start": "2026-10-18",
-   "end": "2026-11-29",
-   "place": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "lat": 35.8157360959,
-   "lng": 127.1455680409,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/62/4123062_image2_1.jpg",
-   "tel": "063-232-9938"
   },
   {
    "id": "674023",
@@ -348,18 +288,6 @@
    "lng": 126.948006124,
    "img": "https://tong.visitkorea.or.kr/cms/resource/91/4178091_image2_1.png",
    "tel": "063-853-6783"
-  },
-  {
-   "id": "4111479",
-   "name": "제3회 추도 섬 영화제",
-   "type": "culture",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "place": "경상남도 통영시 산양읍",
-   "lat": 34.7561870967,
-   "lng": 128.2954572699,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image2_1.png",
-   "tel": "051-790-9433"
   },
   {
    "id": "3049823",
@@ -506,18 +434,6 @@
    "tel": "031-536-9917"
   },
   {
-   "id": "3545306",
-   "name": "포천펫스타",
-   "type": "culture",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "place": "경기도 포천시 신북면 아트밸리로 234 포천 아트밸리",
-   "lat": 37.9234466507,
-   "lng": 127.236500949,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image2_1.jpg",
-   "tel": "0502-1949-0514"
-  },
-  {
    "id": "3432658",
    "name": "함평 겨울빛축제",
    "type": "culture",
@@ -540,18 +456,6 @@
    "lng": 129.1615365475,
    "img": "https://tong.visitkorea.or.kr/cms/resource/41/4155841_image2_1.jpg",
    "tel": "051-749-4062"
-  },
-  {
-   "id": "2987791",
-   "name": "2026 DMZ OPEN Festival",
-   "type": "culture",
-   "start": "2026-10-12",
-   "end": "2026-11-29",
-   "place": "경기도 파주시 문산읍 임진각로 148-40",
-   "lat": 37.8920134562,
-   "lng": 126.7447464059,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image2_1.jpg",
-   "tel": "02-6288-9245"
   },
   {
    "id": "4108260",
@@ -600,18 +504,6 @@
    "lng": 128.4000113993,
    "img": "https://tong.visitkorea.or.kr/cms/resource/43/4153643_image2_1.jpg",
    "tel": "054-979-3211"
-  },
-  {
-   "id": "3492276",
-   "name": "2026 문화가 있는 날",
-   "type": "culture",
-   "start": "2026-04-01",
-   "end": "2026-11-29",
-   "place": "인천광역시 제물포구 송현동",
-   "lat": 37.476334,
-   "lng": 126.632619,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image2_1.png",
-   "tel": "032-575-2526, 070-5001-0265"
   },
   {
    "id": "3488655",
