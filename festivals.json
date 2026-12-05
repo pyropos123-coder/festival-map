@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:15:17.083Z",
+ "updated": "2026-12-05T00:31:47.865Z",
  "items": [
   {
    "id": "141375",
@@ -230,6 +230,18 @@
    "tel": "02-6242-7402"
   },
   {
+   "id": "2640874",
+   "name": "서울라이트 DDP 겨울",
+   "type": "culture",
+   "start": "2026-12-17",
+   "end": "2026-12-31",
+   "place": "서울특별시 중구 을지로 281 (을지로7가) 동대문디자인플라자",
+   "lat": 37.5680445877,
+   "lng": 127.0108903555,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+   "tel": "02-2153-0000"
+  },
+  {
    "id": "3073454",
    "name": "서울라이트 광화문",
    "type": "culture",
@@ -307,9 +319,9 @@
    "type": "nature",
    "start": "2027-01-09",
    "end": "2027-01-31",
-   "place": "강원특별자치도 화천군 화천읍 산천어길 137",
-   "lat": 38.1126243028,
-   "lng": 127.7098811689,
+   "place": "강원특별자치도 화천군 화천읍 산천어길 79 메인 축제장 - 화천천",
+   "lat": 38.1087286117,
+   "lng": 127.7115939273,
    "img": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg",
    "tel": "1688-3005"
   },
@@ -336,6 +348,18 @@
    "lng": 126.6144291728,
    "img": "https://tong.visitkorea.or.kr/cms/resource/24/4136124_image2_1.jpg",
    "tel": "010-2258-9475"
+  },
+  {
+   "id": "3434800",
+   "name": "온천천 빛축제",
+   "type": "culture",
+   "start": "2026-12-18",
+   "end": "2027-02-10",
+   "place": "부산광역시 동래구 온천천로 151 (명륜동) 온천천(동래역 하부~수안초등학교 앞)",
+   "lat": 35.2059399036,
+   "lng": 129.0790169004,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image2_1.jpg",
+   "tel": "051-550-6642"
   },
   {
    "id": "2433596",
@@ -730,7 +754,7 @@
    "place": "경기도 파주시 탄현면 헤이리로 16",
    "lat": 37.7832839326,
    "lng": 126.6946859929,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
    "tel": "031-870-9110"
   },
   {
