@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:44:46.095Z",
+ "updated": "2026-12-06T23:50:33.972Z",
  "items": [
   {
    "id": "141375",
@@ -168,18 +168,6 @@
    "lng": 129.1270845116,
    "img": "https://tong.visitkorea.or.kr/cms/resource/20/4064420_image2_1.jpg",
    "tel": "051-626-7002"
-  },
-  {
-   "id": "4095478",
-   "name": "부산브릿지마라톤",
-   "type": "culture",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "place": "부산광역시 해운대구 APEC로 55 (우동)",
-   "lat": 35.1690637155,
-   "lng": 129.1360182683,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/64/4095564_image2_1.png",
-   "tel": "070-4111-5620"
   },
   {
    "id": "2930662",
@@ -422,18 +410,6 @@
    "tel": "042-383-6855042-672-6857"
   },
   {
-   "id": "2915307",
-   "name": "유성온천 크리스마스축제",
-   "type": "culture",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "place": "대전광역시 유성구 어은로 27 (봉명동) 유림공원",
-   "lat": 36.3606844978,
-   "lng": 127.3576881513,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/18/4181818_image2_1.jpg",
-   "tel": "042-611-6134"
-  },
-  {
    "id": "674023",
    "name": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
    "type": "nature",
@@ -506,18 +482,6 @@
    "tel": "02-6406-6009"
   },
   {
-   "id": "4062805",
-   "name": "충북 괴산 우주특별시：별별탐사대",
-   "type": "culture",
-   "start": "2026-04-30",
-   "end": "2026-12-06",
-   "place": "충청북도 괴산군 괴산읍 충민로검승1길 6",
-   "lat": 36.8053358842675,
-   "lng": 127.824356316082,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/07/4063007_image2_1.jpg",
-   "tel": "043-299-9314"
-  },
-  {
    "id": "2702333",
    "name": "카운트다운 부산",
    "type": "culture",
@@ -563,18 +527,6 @@
    "lat": 37.5836990003,
    "lng": 127.0037166586,
    "img": "https://tong.visitkorea.or.kr/cms/resource/61/4115261_image2_1.png",
-   "tel": "1577-0369"
-  },
-  {
-   "id": "4115275",
-   "name": "쿼드, 연극의 질문들：〈화염〉",
-   "type": "culture",
-   "start": "2026-11-14",
-   "end": "2026-12-06",
-   "place": "서울특별시 종로구 동숭길 122 (동숭동)",
-   "lat": 37.5836990003,
-   "lng": 127.0037166586,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/01/4115301_image2_1.png",
    "tel": "1577-0369"
   },
   {
@@ -876,18 +828,6 @@
    "lng": 126.9767024196,
    "img": "https://tong.visitkorea.or.kr/cms/resource/31/4144231_image2_1.jpg",
    "tel": "070-7178-5840"
-  },
-  {
-   "id": "4127713",
-   "name": "《소장품, 시대의 장면들》",
-   "type": "culture",
-   "start": "2026-10-16",
-   "end": "2026-12-06",
-   "place": "서울특별시 종로구 동숭길 3 (동숭동)",
-   "lat": 37.5805022888,
-   "lng": 127.0032561826,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
-   "tel": "02-760-4850"
   }
  ]
 }
