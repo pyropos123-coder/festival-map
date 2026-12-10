@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:09:07.328Z",
+ "updated": "2026-12-10T07:18:11.619Z",
  "items": [
   {
    "id": "141375",
@@ -96,6 +96,18 @@
    "lng": 126.983677617361,
    "img": "https://tong.visitkorea.or.kr/cms/resource/57/4001657_image2_1.jpg",
    "tel": "행사장 02-319-1220운영사 02-737-6444"
+  },
+  {
+   "id": "1139979",
+   "name": "논산양촌곶감축제",
+   "type": "culture",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "place": "충청남도 논산시 양촌면 양촌리 454 양촌면 양촌리 체육공원",
+   "lat": 36.1292554317,
+   "lng": 127.2473630035,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
+   "tel": "041-730-2982, 2952, 2928"
   },
   {
    "id": "3067459",
@@ -216,6 +228,18 @@
    "lng": 126.976902,
    "img": "https://tong.visitkorea.or.kr/cms/resource/53/4187853_image2_1.png",
    "tel": "02-2133-1936"
+  },
+  {
+   "id": "1095732",
+   "name": "서울빛초롱축제",
+   "type": "culture",
+   "start": "2026-12-11",
+   "end": "2027-01-31",
+   "place": "서울특별시 중구 태평로1가 1 청계천(청계광장 ~ 삼일교)",
+   "lat": 37.569204,
+   "lng": 126.977633,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
+   "tel": "02-3788-8168"
   },
   {
    "id": "140682",
@@ -523,10 +547,10 @@
    "type": "culture",
    "start": "2027-01-01",
    "end": "2027-01-31",
-   "place": "강원특별자치도 평창군 진부면 경강로 3562",
+   "place": "강원특별자치도 평창군 진부면 경강로 3562 진부면 오대천 평창송어축제장",
    "lat": 37.633179513,
    "lng": 128.5569912325,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg",
+   "img": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image2_1.JPG",
    "tel": "033-336-4000"
   },
   {
