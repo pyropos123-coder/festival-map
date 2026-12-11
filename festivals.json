@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:18:11.619Z",
+ "updated": "2026-12-11T08:49:32.198Z",
  "items": [
   {
    "id": "141375",
@@ -60,6 +60,18 @@
    "lng": 129.1185199367,
    "img": "https://tong.visitkorea.or.kr/cms/resource/97/4163097_image2_1.jpg",
    "tel": "051-610-6518"
+  },
+  {
+   "id": "674004",
+   "name": "광진구 아차산 새해맞이 축제",
+   "type": "culture",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "place": "서울특별시 광진구 워커힐로 127 (광장동) 아차산 어울림 광장",
+   "lat": 37.5518970832,
+   "lng": 127.1012457289,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+   "tel": "02-450-7596"
   },
   {
    "id": "3035607",
@@ -348,18 +360,6 @@
    "lng": 126.7632829018,
    "img": "https://tong.visitkorea.or.kr/cms/resource/81/3566581_image2_1.jpg",
    "tel": "031-950-8433"
-  },
-  {
-   "id": "2933428",
-   "name": "울산 성남동 눈꽃축제",
-   "type": "nature",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "place": "울산광역시 중구 젊음의거리 15 (성남동) 젊음의거리 일원",
-   "lat": 35.5535380301,
-   "lng": 129.3173082015,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg",
-   "tel": "010-4825-0560"
   },
   {
    "id": "3578130",
