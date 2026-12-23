@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:41:53.960Z",
+ "updated": "2026-12-23T22:29:56.268Z",
  "items": [
   {
    "id": "141375",
@@ -48,6 +48,18 @@
    "lng": 127.1275388557,
    "img": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg",
    "tel": "041-840-8401"
+  },
+  {
+   "id": "2667017",
+   "name": "고령 대가야축제",
+   "type": "culture",
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "place": "경상북도 고령군 대가야로 1216 대가야역사테마관광지 대가야역사테마관광지",
+   "lat": 35.7212108501,
+   "lng": 128.2599377375,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/17/4057817_image2_1.jpg",
+   "tel": "054-955-0808"
   },
   {
    "id": "3576410",
@@ -120,6 +132,18 @@
    "lng": 126.983677617361,
    "img": "https://tong.visitkorea.or.kr/cms/resource/57/4001657_image2_1.jpg",
    "tel": "행사장 02-319-1220운영사 02-737-6444"
+  },
+  {
+   "id": "391883",
+   "name": "대관령눈꽃축제",
+   "type": "nature",
+   "start": "2027-01-29",
+   "end": "2027-02-09",
+   "place": "강원특별자치도 평창군 대관령로 135-9 (대관령면) 대관령면 송천일원",
+   "lat": 37.6725471802,
+   "lng": 128.7110223691,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/74/4289074_image2_1.jpg",
+   "tel": "033-335-3995"
   },
   {
    "id": "3067459",
@@ -276,6 +300,18 @@
    "lng": 128.6205782501,
    "img": "https://tong.visitkorea.or.kr/cms/resource/58/4173758_image2_1.JPG",
    "tel": "053-668-1504"
+  },
+  {
+   "id": "3444186",
+   "name": "스마일 완도 희망 해맞이 행사",
+   "type": "culture",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "place": "전남광주통합특별시 완도군 신지면 명사십리길 85-207 완토리니",
+   "lat": 34.3279370883,
+   "lng": 126.8154014375,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image2_1.jpeg",
+   "tel": "061-550-5433"
   },
   {
    "id": "1762432",
@@ -578,6 +614,18 @@
    "tel": "051-749-4062"
   },
   {
+   "id": "1769697",
+   "name": "홍천강 꽁꽁축제",
+   "type": "culture",
+   "start": "2027-01-08",
+   "end": "2027-01-24",
+   "place": "강원특별자치도 홍천군 홍천읍 갈마곡리 신장대리 85 홍천강변일원",
+   "lat": 37.688135,
+   "lng": 127.886729,
+   "img": "https://tong.visitkorea.or.kr/cms/resource/55/4289155_image2_1.jpg",
+   "tel": "033-439-5800"
+  },
+  {
    "id": "4181749",
    "name": "횡성 트윙클 크리스마스가든 축제",
    "type": "culture",
@@ -600,18 +648,6 @@
    "lng": 128.8966076947,
    "img": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image2_1.jpg",
    "tel": "033-655-3230"
-  },
-  {
-   "id": "2802077",
-   "name": "2026 과학영재교육 페스티벌",
-   "type": "culture",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "place": "서울특별시 강남구 테헤란로7길 22 (역삼동)",
-   "lat": 37.5007217702,
-   "lng": 127.030740311,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
-   "tel": "02-559-3887"
   },
   {
    "id": "3488421",
@@ -660,18 +696,6 @@
    "lng": 127.736371787128,
    "img": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg",
    "tel": "070-4337-5058"
-  },
-  {
-   "id": "4185183",
-   "name": "2026 소공인 페스타",
-   "type": "culture",
-   "start": "2026-12-22",
-   "end": "2026-12-23",
-   "place": "서울특별시 강남구 남부순환로 3104 (대치동)",
-   "lat": 37.495678659,
-   "lng": 127.0719120293,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
-   "tel": "02-2231-3694"
   },
   {
    "id": "3107059",
