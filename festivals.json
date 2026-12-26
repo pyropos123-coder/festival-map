@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:23:56.313Z",
+ "updated": "2026-12-26T21:18:23.773Z",
  "items": [
   {
    "id": "141375",
@@ -206,18 +206,6 @@
    "tel": "02-2133-2543"
   },
   {
-   "id": "1032770",
-   "name": "부산국제매직페스티벌",
-   "type": "culture",
-   "start": "2026-06-28",
-   "end": "2026-12-26",
-   "place": "부산광역시 해운대구 수영강변대로 120 (우동)",
-   "lat": 35.1710365257,
-   "lng": 129.1270845116,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/20/4064420_image2_1.jpg",
-   "tel": "051-626-7002"
-  },
-  {
    "id": "3367405",
    "name": "비건·할랄뷰티페어",
    "type": "culture",
@@ -408,18 +396,6 @@
    "lng": 126.7632829018,
    "img": "https://tong.visitkorea.or.kr/cms/resource/81/3566581_image2_1.jpg",
    "tel": "031-950-8433"
-  },
-  {
-   "id": "3578130",
-   "name": "울산 크리스마스 마켓",
-   "type": "culture",
-   "start": "2026-11-27",
-   "end": "2026-12-26",
-   "place": "울산광역시 남구 대공원로 94 (옥동)",
-   "lat": 35.5316566254,
-   "lng": 129.2935190325,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/40/4153340_image2_1.jpg",
-   "tel": "052-271-8701"
   },
   {
    "id": "909135",
@@ -648,18 +624,6 @@
    "lng": 128.8966076947,
    "img": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image2_1.jpg",
    "tel": "033-655-3230"
-  },
-  {
-   "id": "3488421",
-   "name": "2026 국립극장 쏙쏙들이페스티벌",
-   "type": "culture",
-   "start": "2026-03-14",
-   "end": "2026-12-26",
-   "place": "경기도 파주시 탄현면 헤이리로 16",
-   "lat": 37.7832839326,
-   "lng": 126.6946859929,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/10/4272610_image2_1.jpg",
-   "tel": "031-870-9110"
   },
   {
    "id": "4153641",
