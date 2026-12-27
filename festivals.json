@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:18:23.773Z",
+ "updated": "2026-12-27T21:49:09.439Z",
  "items": [
   {
    "id": "141375",
@@ -24,18 +24,6 @@
    "lng": 127.916414,
    "img": "https://tong.visitkorea.or.kr/cms/resource/17/3589017_image2_1.jpg",
    "tel": "055-940-3420"
-  },
-  {
-   "id": "3439947",
-   "name": "강남아이즈 미디어 윈터페스타",
-   "type": "culture",
-   "start": "2026-12-03",
-   "end": "2026-12-27",
-   "place": "서울특별시 강남구 테헤란로 지하538 (삼성동) 서울 강남구 삼성역(무역센터) 5번출구",
-   "lat": 37.5088619974,
-   "lng": 127.0630730098,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
-   "tel": "02-552-1281"
   },
   {
    "id": "4179229",
@@ -156,18 +144,6 @@
    "lng": 128.7110223691,
    "img": "https://tong.visitkorea.or.kr/cms/resource/74/4289074_image2_1.jpg",
    "tel": "033-335-3995"
-  },
-  {
-   "id": "3067459",
-   "name": "대천겨울바다사랑축제",
-   "type": "nature",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "place": "충청남도 보령시 고잠2길 55 (신흑동) 보령머드테마파크, 머드광장",
-   "lat": 36.3149930238,
-   "lng": 126.5134166434,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/66/4184066_image2_1.jpg",
-   "tel": "041-930-0891"
   },
   {
    "id": "4278637",
@@ -494,18 +470,6 @@
    "tel": "02-6010-9536"
   },
   {
-   "id": "4115260",
-   "name": "쿼드, 연극의 질문들：〈서안화차〉",
-   "type": "culture",
-   "start": "2026-12-16",
-   "end": "2026-12-27",
-   "place": "서울특별시 종로구 동숭길 122 (동숭동)",
-   "lat": 37.5836990003,
-   "lng": 127.0037166586,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/61/4115261_image2_1.png",
-   "tel": "1577-0369"
-  },
-  {
    "id": "4082595",
    "name": "팔색찬란",
    "type": "culture",
@@ -554,18 +518,6 @@
    "tel": "031-536-9917"
   },
   {
-   "id": "2828431",
-   "name": "한강페스티벌",
-   "type": "culture",
-   "start": "2026-12-19",
-   "end": "2026-12-27",
-   "place": "서울시 영등포구 여의도동 8 여의도한강공원",
-   "lat": 37.5263474738,
-   "lng": 126.9335954317,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
-   "tel": "02-120"
-  },
-  {
    "id": "3432658",
    "name": "함평 겨울빛축제",
    "type": "culture",
@@ -600,30 +552,6 @@
    "lng": 127.886729,
    "img": "https://tong.visitkorea.or.kr/cms/resource/55/4289155_image2_1.jpg",
    "tel": "033-439-5800"
-  },
-  {
-   "id": "4181749",
-   "name": "횡성 트윙클 크리스마스가든 축제",
-   "type": "culture",
-   "start": "2026-12-18",
-   "end": "2026-12-27",
-   "place": "강원특별자치도 횡성군 횡성읍 문예로 75 횡성문화체육공원 일원 (부대행사장: 횡성 3·1공원)",
-   "lat": 37.4886360325,
-   "lng": 127.9752016946,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
-   "tel": "033-808-8007033-808-8009"
-  },
-  {
-   "id": "4185155",
-   "name": "2026 강릉 로컬 푸드 팝업스토어",
-   "type": "food",
-   "start": "2026-12-01",
-   "end": "2026-12-27",
-   "place": "강원특별자치도 강릉시 성남동 109-1",
-   "lat": 37.7517354875,
-   "lng": 128.8966076947,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image2_1.jpg",
-   "tel": "033-655-3230"
   },
   {
    "id": "4153641",
@@ -720,18 +648,6 @@
    "lng": 126.9758957396,
    "img": "https://tong.visitkorea.or.kr/cms/resource/61/4103061_image2_1.jpg",
    "tel": "02-724-6319"
-  },
-  {
-   "id": "4271041",
-   "name": "ACC 윈터 페스타",
-   "type": "culture",
-   "start": "2026-12-18",
-   "end": "2026-12-27",
-   "place": "전남광주통합특별시 동구 문화전당로 38 (광산동) 국립아시아문화전당 아시아 문화광장",
-   "lat": 35.1470573042,
-   "lng": 126.920031435,
-   "img": "https://tong.visitkorea.or.kr/cms/resource/52/4271052_image2_1.png",
-   "tel": "1899-5566"
   },
   {
    "id": "3473295",
