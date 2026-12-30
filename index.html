@@ -8,6 +8,9 @@
 <meta property="og:title" content="우리나라 축제 지도">
 <meta property="og:description" content="이번 주말 어디 갈까? 전국 축제를 지도에서 찾아보세요.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://pyropos123-coder.github.io/festival-map/">
+<meta property="og:image" content="https://pyropos123-coder.github.io/festival-map/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#16222b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎆</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -38,6 +41,7 @@ main{display:grid;gap:12px;padding:8px 16px 28px;max-width:1000px;margin:0 auto}
 .empty{padding:28px 12px;text-align:center;color:var(--sub);background:var(--card);border:1px dashed var(--line);border-radius:10px}
 .pin{width:18px;height:18px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.4);cursor:pointer}
 .pin.sel{width:26px;height:26px;border-color:#16222b}
+.me{width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 6px rgba(26,115,232,.25)}
 .sheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:520px;max-height:80vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:18px 18px 0 0;padding:16px 18px calc(18px + env(safe-area-inset-bottom,0));box-shadow:0 -8px 30px rgba(0,0,0,.2);transform:translateY(105%);transition:transform .25s;z-index:10}
 .sheet.open{transform:none}
 @media(prefers-reduced-motion:reduce){.sheet{transition:none}}
@@ -52,7 +56,7 @@ footer{max-width:1000px;margin:0 auto;padding:0 16px 24px;font-size:12px;color:v
 </style>
 </head>
 <body>
-<header><h1>우리나라 축제 지도</h1><p id="updated">축제 정보를 불러오는 중…</p></header>
+<header><h1>우리나라 축제 지도</h1><a href="https://docs.google.com/forms/d/e/1FAIpQLSeG2WRVyGR2K8oWwjZMNM8defIZ0PN-ezMJHdkrG9CYlf05HQ/viewform" target="_blank" rel="noopener" style="display:inline-block;margin:8px 0;padding:6px 14px;border-radius:999px;background:#5b4bd6;color:#fff;text-decoration:none;font-weight:700">📝 1분 설문에 참여해 주세요</a><p id="updated">축제 정보를 불러오는 중…</p></header>
 <div class="bar" id="period"></div>
 <div class="bar" id="type"></div>
 <div class="bar"><select id="region" aria-label="지역"></select><button class="chip" id="near" aria-pressed="false">📍 내 주변순</button><button class="chip" id="long" aria-pressed="false">장기 행사 포함</button></div>
@@ -89,7 +93,7 @@ let all=[], period="all", type="all", region="all", here=null, sel=null, map=nul
 function visible(){
   const fs = all.filter(f => f.e>=TODAY && PERIODS[period][1](f) && (type==="all"||f.type===type) && (region==="all"||f.region===region) && (showLong||!f.long));
   fs.forEach(f => f.d = here ? km(here.lat,here.lng,f.lat,f.lng) : null);
-  return fs.sort((a,b) => here ? a.d-b.d : (a.s>TODAY)-(b.s>TODAY) || (a.s>TODAY ? a.s-b.s : a.e-b.e));
+  return fs.sort((a,b) => (a.s>TODAY)-(b.s>TODAY) || (here ? a.d-b.d : (a.s>TODAY ? a.s-b.s : a.e-b.e)));
 }
 function chips(el, items, cur, set){
   el.innerHTML = items.map(([k,l]) => `<button class="chip" data-k="${k}" aria-pressed="${cur===k}">${l}</button>`).join("");
@@ -100,7 +104,7 @@ function render(fit){
   chips($("type"), [["all","모든 유형"],...Object.entries(TYPES).map(([k,v])=>[k,v[0]])], type, v=>type=v);
   const fs = visible();
   if(sel && !fs.some(f=>f.id===sel)) closeSheet();
-  $("count").textContent = `축제 ${fs.length}개 · 45일 넘는 장기 행사는 기본으로 숨겨요`;
+  $("count").textContent = `축제 ${fs.length}개 · ${here?"진행 중 먼저, 가까운 순 · ":""}45일 넘는 장기 행사는 기본으로 숨겨요`;
   $("list").innerHTML = fs.length ? fs.map(f => { const [b,c]=status(f);
     return `<button class="card${f.id===sel?" sel":""}" data-id="${esc(f.id)}" style="border-left-color:${TYPES[f.type][1]}"><b>${esc(f.name)}<span class="badge ${c}">${b}</span></b><small>${range(f)} · ${esc(f.place)}${f.d!=null?` · ${f.d<10?f.d.toFixed(1):Math.round(f.d)}km`:""}</small></button>`; }).join("")
     : `<div class="empty">조건에 맞는 축제가 없어요. 기간·유형·지역을 바꿔 보세요.</div>`;
@@ -118,7 +122,7 @@ function drawPins(fs, fit){
     const o = new kakao.maps.CustomOverlay({position:new kakao.maps.LatLng(f.lat,f.lng), content:el, yAnchor:.5, zIndex:f.id===sel?5:1});
     o.setMap(map); overlays.push(o);
   });
-  if(fit && fs.length){ const b=new kakao.maps.LatLngBounds(); fs.forEach(f=>b.extend(new kakao.maps.LatLng(f.lat,f.lng))); map.setBounds(b,60,60,60,60); }
+  if(fit && fs.length && !here){ const b=new kakao.maps.LatLngBounds(); fs.forEach(f=>b.extend(new kakao.maps.LatLng(f.lat,f.lng))); map.setBounds(b,60,60,60,60); }
 }
 function openSheet(id){
   sel = id; const f = all.find(x=>x.id===id); if(!f) return;
@@ -145,10 +149,25 @@ $("close").onclick = () => { closeSheet(); render(false); };
 $("list").onclick = e => { const c=e.target.closest(".card"); if(c) openSheet(c.dataset.id); };
 $("region").onchange = e => { region=e.target.value; render(true); };
 $("long").onclick = () => { showLong=!showLong; $("long").setAttribute("aria-pressed",showLong); render(true); };
+let meOverlay=null;
+function showMe(){
+  if(!map||!here) return;
+  const c=new kakao.maps.LatLng(here.lat,here.lng);
+  if(meOverlay) meOverlay.setMap(null);
+  const d=document.createElement("div"); d.className="me"; d.title="내 위치";
+  meOverlay=new kakao.maps.CustomOverlay({position:c,content:d,yAnchor:.5,zIndex:9}); meOverlay.setMap(map);
+  map.setLevel(10); map.setCenter(c);
+}
+function locate(auto){
+  if(!navigator.geolocation){ if(!auto) alert("이 브라우저는 위치 기능을 지원하지 않아요."); return; }
+  navigator.geolocation.getCurrentPosition(p => {
+    here={lat:p.coords.latitude,lng:p.coords.longitude};
+    $("near").setAttribute("aria-pressed","true"); showMe(); render(false);
+  }, () => { if(!auto) alert("위치 권한이 필요해요. 브라우저 주소창의 위치 권한을 허용해 주세요."); }, {timeout:8000, maximumAge:300000});
+}
 $("near").onclick = () => {
-  if(here){ here=null; $("near").setAttribute("aria-pressed","false"); return render(false); }
-  navigator.geolocation?.getCurrentPosition(p => { here={lat:p.coords.latitude,lng:p.coords.longitude}; $("near").setAttribute("aria-pressed","true"); render(false); },
-    () => alert("위치 권한이 필요해요. 브라우저 설정에서 허용해 주세요."), {timeout:8000});
+  if(here){ here=null; $("near").setAttribute("aria-pressed","false"); if(meOverlay){ meOverlay.setMap(null); meOverlay=null; } return render(true); }
+  locate(false);
 };
 
 function mapNote(msg){ $("map").style.display="none"; $("mapnote").hidden=false; $("mapnote").textContent=msg; }
@@ -159,7 +178,7 @@ function initMap(){
   s.onload = () => kakao.maps.load(() => {
     map = new kakao.maps.Map($("map"), {center:new kakao.maps.LatLng(36.3,127.8), level:13});
     map.addControl(new kakao.maps.ZoomControl(), kakao.maps.ControlPosition.RIGHT);
-    render(true);
+    render(true); showMe();
   });
   s.onerror = () => mapNote("지도를 불러오지 못했어요. 키와 등록 도메인을 확인해 주세요. 목록은 계속 쓸 수 있어요.");
   document.head.appendChild(s);
@@ -177,7 +196,7 @@ async function load(){
   render(true);
   const h = decodeURIComponent(location.hash.slice(1)); if(h) openSheet(h);
 }
-initMap(); load();
+initMap(); load(); locate(true);
 </script>
 </body>
 </html>
